@@ -189,9 +189,9 @@ class WebController extends Controller
             'description' => $request->description,
             'price' => $request->price,
             'img' => $request->img,
-            'category_id' => $request->category_id ?? null,
-            'flavor_id' => $request->flavor_id ?? null,
-            'type_id' => $request->type_id ?? null
+            'category_id' => $request->category_id,
+            'flavor_id' => $request->flavor_id,
+            'type_id' => $request->type_id 
 
         ]);
 
